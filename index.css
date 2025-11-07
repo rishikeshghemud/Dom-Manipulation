@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    font-weight: normal;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    position: absolute;
+    top: 5rem;
+    left: 10rem;
+}
+
+#title {
+    font-size: 2rem;
+}
+
+#subtitle {
+    font-size: 1rem;
+}
+
+#count {
+    font-weight: bold;
+}
+
+.line {
+    width: 13rem;
+}
+
+#error {
+    color: red;
+}
+
+#buttons {
+    display: flex;
+    gap: 0.2rem;
+}
+
+button#increment, button#decrement {
+    background-color: white;
+    color: black;
+    width: 6rem;
+    height: 2.5rem;
+    cursor: pointer;
+}
+
+button#clear {
+    background-color: black;
+    color: white;
+    width: 6rem;
+    height: 2.5rem;
+    border: 0.1px solid white;
+    cursor: pointer;
+}
+
+button#decrement:disabled {
+    background-color: lightblue;
+    cursor: not-allowed;
+}
